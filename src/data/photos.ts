@@ -1,0 +1,87 @@
+import type { Cena, Foto } from './types'
+
+/**
+ * Fotografias com Unsplash License (uso comercial gratuito, sem necessidade de
+ * autorização). Os créditos são exibidos por cortesia. Fotos de imóveis são
+ * apenas ilustrativas e não representam imóveis da PruMar: substituir pelas
+ * fotos oficiais de cada anúncio na integração.
+ */
+const f = (cena: Cena, id: string, alt: string, autor: string, local?: string): Foto => ({
+  cena,
+  id,
+  alt,
+  autor,
+  local,
+})
+
+export const cidade = {
+  hero: f('cidade', 'photo-1728894989175-472fa8e559d2',
+    'Vista aérea de João Pessoa com edifícios residenciais e o mar ao fundo',
+    'Sara Gomes',
+    'João Pessoa, PB',
+  ),
+  tambau: f('orla', 'photo-1732217164523-d147e04babaf',
+    'Vista aérea da orla de Tambaú com o Hotel Tambaú e o mar',
+    'Hugo Fabricio',
+    'Hotel Tambaú, João Pessoa',
+  ),
+  caboBranco: f('orla', 'photo-1451843179975-3c05cb6e8ecd',
+    'Paisagem da orla do Cabo Branco em João Pessoa',
+    'Roberto Júnior',
+    'Cabo Branco, João Pessoa',
+  ),
+  manaira: f('cidade', 'photo-1732217370219-f18445bc09b0',
+    'Vista aérea de Manaíra com edifícios e a faixa de praia',
+    'Hugo Fabricio',
+    'Manaíra, João Pessoa',
+  ),
+  praia: f('orla', 'photo-1582741099331-e0918de0565f',
+    'Pessoas na praia em um dia de sol em João Pessoa',
+    'thiago japyassu',
+    'João Pessoa, PB',
+  ),
+  agua: f('cidade', 'photo-1704659862301-b5420b437ac9',
+    'Vista de João Pessoa a partir da água',
+    'thiago japyassu',
+    'João Pessoa, PB',
+  ),
+}
+
+export const foto = {
+  torreEntardecer: f('torre', 'photo-1768913573640-f3e66eeb2168', 'Edifício residencial alto com janelas iluminadas ao entardecer', 'You Le'),
+  predioOrla: f('torre', 'photo-1766791785201-bf61e77bd4e4', 'Edifícios residenciais modernos à beira-mar', 'Nikolai Kolosov'),
+  torreBranca: f('torre', 'photo-1565363887715-8884629e09ee', 'Fachada branca de edifício residencial alto', 'Mika Baumeister'),
+  torreBranca2: f('torre', 'photo-1515829231605-2d8e4455af56', 'Edifício residencial branco visto de baixo', 'Simone Hutsch'),
+  concreto: f('torre', 'photo-1459767129954-1b1c1f9b9ace', 'Fachada de concreto branco com varandas', 'Grant Lemons'),
+  fachadaAzul: f('torre', 'photo-1617788982734-8ac82b25b8e1', 'Edifício branco e azul com varandas', 'Kylie Cheung'),
+  predioOceano: f('torre', 'photo-1769204268793-cb909d740561', 'Edifícios residenciais com vista para o oceano', 'Aliaksei Lepik'),
+  parqueOceano: f('torre', 'photo-1771913044064-3ac9527c43c1', 'Edifícios voltados para um parque tropical e o mar', 'Raúl Mermans García'),
+  predioMar: f('torre', 'photo-1751104901730-df63a9cad133', 'Edifício de frente para o mar em dia nublado', 'Zoshua Colah'),
+  usoMisto: f('loja', 'photo-1759299596344-cc2e0c26003a', 'Edifício residencial com lojas no térreo', 'Julio Lopez'),
+  geometria: f('torre', 'photo-1750137776470-44928cec4305', 'Detalhe de fachada moderna com recortes para o céu', 'Voyager Wang'),
+  casaTresPavimentos: f('casa', 'photo-1657346088167-b982455bf29a', 'Casa moderna de três pavimentos ao anoitecer', 'George Barros'),
+  casaPergolado: f('casa', 'photo-1633354747567-e0682586f082', 'Casa moderna com pergolado', 'juan verdaguer aguerrebehere'),
+  casaPalmeiras: f('casa', 'photo-1719887805632-de5be825f72b', 'Casa com grandes janelas e palmeiras', 'Jusuf Bachtiar'),
+  casaBranca: f('casa', 'photo-1628012209120-d9db7abf7eab', 'Casa de concreto branco sob céu azul', 'Felix'),
+  garagem: f('casa', 'photo-1558661091-5cc1b64d0dc5', 'Garagem integrada a casa contemporânea', 'Jonathan Borba'),
+  piscinaCasa: f('piscina', 'photo-1660361338517-8c8fbb3ac264', 'Casa com piscina e área externa', 'Bilal Mansuri'),
+  salaClara: f('sala', 'photo-1760067537064-b3a93d6e4bc2', 'Sala de estar com sofá branco e cadeiras de madeira', 'Alef Morais'),
+  salaJanelas: f('sala', 'photo-1760067537639-0fb475c87657', 'Sala ampla com janelas grandes', 'Alef Morais'),
+  cozinhaMesa: f('cozinha', 'photo-1760067538241-33a8694d9e23', 'Cozinha integrada com mesa de jantar', 'Alef Morais'),
+  salaMadeira: f('sala', 'photo-1760067538299-3f58e7a99fc5', 'Sala com sofás e piso de madeira', 'Alef Morais'),
+  quartoVista: f('quarto', 'photo-1760067538083-b9d87cd6706c', 'Quarto com janelas amplas voltadas para a vegetação', 'Alef Morais'),
+  cozinhaBancada: f('cozinha', 'photo-1760067537022-eb0ddf877249', 'Bancada de cozinha moderna', 'Alef Morais'),
+  salaPlantas: f('sala', 'photo-1760067537620-6aaab015fba5', 'Sala de estar com plantas', 'Alef Morais'),
+  varandaLounge: f('varanda', 'photo-1760067537956-a206c6181f56', 'Área externa com sofás e cadeiras', 'Alef Morais'),
+  cozinhaIlha: f('cozinha', 'photo-1760067537540-cc36c1700d7e', 'Cozinha com ilha e vista para o jardim', 'Alef Morais'),
+  banheiro: f('banheiro', 'photo-1760067537877-dd4d2722c649', 'Banheiro com bancada dupla e box de vidro', 'Alef Morais'),
+  quartoAconchego: f('quarto', 'photo-1760067537346-520d3ecf9c29', 'Quarto aconchegante com janela ampla', 'Alef Morais'),
+  varandaMar: f('varanda', 'photo-1702830499141-a0634d87d6af', 'Varanda com vista para o mar', 'David Kuvaev'),
+  jantarPraia: f('sala', 'photo-1779903726785-7cf25bed78f7', 'Sala de jantar com vista para a praia', 'Caroline Badran'),
+  jantarOceano: f('sala', 'photo-1779903726439-5c27e3996c8a', 'Sala de jantar com janelas amplas para o oceano', 'Caroline Badran'),
+  piscinaPredio: f('piscina', 'photo-1656038339732-89cfc55bc6b7', 'Piscina com espreguiçadeiras e edifícios ao fundo', 'Linha ISO'),
+  escritorio: f('escritorio', 'photo-1666876744043-ac474c8026af', 'Sala de trabalho com mesa e cadeira', 'Ricardo Magalhães'),
+  escritorio2: f('escritorio', 'photo-1666876644556-05f782fe49da', 'Estação de trabalho com computador', 'Ricardo Magalhães'),
+  escritorio3: f('escritorio', 'photo-1666876810940-b3a8d7b9bc78', 'Sala com mesa e estante de livros', 'Ricardo Magalhães'),
+  salaTv: f('sala', 'photo-1712780034670-85f06026135a', 'Sala de estar mobiliada', 'Fábio Márcio de Souza'),
+}
